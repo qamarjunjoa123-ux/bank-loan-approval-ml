@@ -1,0 +1,4 @@
+income,loan_amount,credit_score,employment_type,city
+150000,300000,720,salaried,Karachi
+80000,500000,590,contract,Lahore
+200000,400000,760,self_employed,Islamabad
