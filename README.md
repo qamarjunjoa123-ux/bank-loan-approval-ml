@@ -1,4 +1,4 @@
-# Loan Approval ML App (Track B)
+# Bank Loan Approval ML App
 
 End-to-end tabular ML application using a leakage-safe scikit-learn `Pipeline`, model comparison, input validation, and a Streamlit UI.
 
